@@ -27,4 +27,4 @@
 
 ## Connect With Me
 - **LinkedIn:** [linkedin.com/in/vishnu-sapkota-b6411344a]
-- **Email:** vishnusap.1233@gmail.com
+- **Email:** @krmangalam.edu.in
